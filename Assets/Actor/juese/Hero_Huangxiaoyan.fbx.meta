@@ -1,0 +1,3232 @@
+fileFormatVersion: 2
+guid: 69c644ba1b3b58f449937daec41065d6
+ModelImporter:
+  serializedVersion: 22200
+  internalIDToNameTable:
+  - first:
+      1: 100000
+    second: Bip01
+  - first:
+      1: 100002
+    second: Bip01 Footsteps
+  - first:
+      1: 100004
+    second: Bip01 Head
+  - first:
+      1: 100006
+    second: Bip01 L Calf
+  - first:
+      1: 100008
+    second: Bip01 L Clavicle
+  - first:
+      1: 100010
+    second: Bip01 L Finger0
+  - first:
+      1: 100012
+    second: Bip01 L Finger01
+  - first:
+      1: 100014
+    second: Bip01 L Finger02
+  - first:
+      1: 100016
+    second: Bip01 L Finger1
+  - first:
+      1: 100018
+    second: Bip01 L Finger11
+  - first:
+      1: 100020
+    second: Bip01 L Finger12
+  - first:
+      1: 100022
+    second: Bip01 L Finger2
+  - first:
+      1: 100024
+    second: Bip01 L Finger21
+  - first:
+      1: 100026
+    second: Bip01 L Finger22
+  - first:
+      1: 100028
+    second: Bip01 L Finger3
+  - first:
+      1: 100030
+    second: Bip01 L Finger31
+  - first:
+      1: 100032
+    second: Bip01 L Finger32
+  - first:
+      1: 100034
+    second: Bip01 L Finger4
+  - first:
+      1: 100036
+    second: Bip01 L Finger41
+  - first:
+      1: 100038
+    second: Bip01 L Finger42
+  - first:
+      1: 100040
+    second: Bip01 L Foot
+  - first:
+      1: 100042
+    second: Bip01 L Forearm
+  - first:
+      1: 100044
+    second: Bip01 L Hand
+  - first:
+      1: 100046
+    second: Bip01 L Thigh
+  - first:
+      1: 100048
+    second: Bip01 L Toe0
+  - first:
+      1: 100050
+    second: Bip01 L UpperArm
+  - first:
+      1: 100052
+    second: Bip01 Neck
+  - first:
+      1: 100054
+    second: Bip01 Pelvis
+  - first:
+      1: 100056
+    second: Bip01 R Calf
+  - first:
+      1: 100058
+    second: Bip01 R Clavicle
+  - first:
+      1: 100060
+    second: Bip01 R Finger0
+  - first:
+      1: 100062
+    second: Bip01 R Finger01
+  - first:
+      1: 100064
+    second: Bip01 R Finger02
+  - first:
+      1: 100066
+    second: Bip01 R Finger1
+  - first:
+      1: 100068
+    second: Bip01 R Finger11
+  - first:
+      1: 100070
+    second: Bip01 R Finger12
+  - first:
+      1: 100072
+    second: Bip01 R Finger2
+  - first:
+      1: 100074
+    second: Bip01 R Finger21
+  - first:
+      1: 100076
+    second: Bip01 R Finger22
+  - first:
+      1: 100078
+    second: Bip01 R Finger3
+  - first:
+      1: 100080
+    second: Bip01 R Finger31
+  - first:
+      1: 100082
+    second: Bip01 R Finger32
+  - first:
+      1: 100084
+    second: Bip01 R Finger4
+  - first:
+      1: 100086
+    second: Bip01 R Finger41
+  - first:
+      1: 100088
+    second: Bip01 R Finger42
+  - first:
+      1: 100090
+    second: Bip01 R Foot
+  - first:
+      1: 100092
+    second: Bip01 R Forearm
+  - first:
+      1: 100094
+    second: Bip01 R Hand
+  - first:
+      1: 100096
+    second: Bip01 R Thigh
+  - first:
+      1: 100098
+    second: Bip01 R Toe0
+  - first:
+      1: 100100
+    second: Bip01 R UpperArm
+  - first:
+      1: 100102
+    second: Bip01 Spine
+  - first:
+      1: 100104
+    second: Bip01 Spine1
+  - first:
+      1: 100106
+    second: Bip01 Spine2
+  - first:
+      1: 100108
+    second: Bone01
+  - first:
+      1: 100110
+    second: Bone01(mirrored)
+  - first:
+      1: 100112
+    second: Bone02
+  - first:
+      1: 100114
+    second: Bone02(mirrored)
+  - first:
+      1: 100116
+    second: Bone03
+  - first:
+      1: 100118
+    second: Bone03(mirrored)
+  - first:
+      1: 100120
+    second: Bone04
+  - first:
+      1: 100122
+    second: Bone04(mirrored)
+  - first:
+      1: 100124
+    second: Bone06
+  - first:
+      1: 100126
+    second: Bone06(mirrored)
+  - first:
+      1: 100128
+    second: Bone07
+  - first:
+      1: 100130
+    second: Bone07(mirrored)
+  - first:
+      1: 100132
+    second: Bone08
+  - first:
+      1: 100134
+    second: Bone08(mirrored)
+  - first:
+      1: 100136
+    second: Bone088
+  - first:
+      1: 100138
+    second: Bone089
+  - first:
+      1: 100140
+    second: Bone09
+  - first:
+      1: 100142
+    second: Bone09(mirrored)
+  - first:
+      1: 100144
+    second: Bone090
+  - first:
+      1: 100146
+    second: Bone091
+  - first:
+      1: 100148
+    second: Bone092
+  - first:
+      1: 100150
+    second: Bone093
+  - first:
+      1: 100152
+    second: Bone094
+  - first:
+      1: 100154
+    second: Bone10
+  - first:
+      1: 100156
+    second: Bone10(mirrored)
+  - first:
+      1: 100158
+    second: Bone102
+  - first:
+      1: 100160
+    second: Bone102(mirrored)
+  - first:
+      1: 100162
+    second: Bone103
+  - first:
+      1: 100164
+    second: Bone103(mirrored)
+  - first:
+      1: 100166
+    second: Bone104
+  - first:
+      1: 100168
+    second: Bone104(mirrored)
+  - first:
+      1: 100170
+    second: Bone105
+  - first:
+      1: 100172
+    second: Bone105(mirrored)
+  - first:
+      1: 100174
+    second: Bone106
+  - first:
+      1: 100176
+    second: Bone106(mirrored)
+  - first:
+      1: 100178
+    second: Bone107
+  - first:
+      1: 100180
+    second: Bone107(mirrored)
+  - first:
+      1: 100182
+    second: Bone14
+  - first:
+      1: 100184
+    second: Bone15
+  - first:
+      1: 100186
+    second: Bone16
+  - first:
+      1: 100188
+    second: Bone17
+  - first:
+      1: 100190
+    second: Bone19
+  - first:
+      1: 100192
+    second: Bone22
+  - first:
+      1: 100194
+    second: Bone25
+  - first:
+      1: 100196
+    second: Bone26
+  - first:
+      1: 100198
+    second: Bone29
+  - first:
+      1: 100200
+    second: Bone31(mirrored)
+  - first:
+      1: 100202
+    second: Bone31(mirrored)(mirrored)
+  - first:
+      1: 100204
+    second: Bone32(mirrored)
+  - first:
+      1: 100206
+    second: Bone32(mirrored)(mirrored)
+  - first:
+      1: 100208
+    second: Bone33(mirrored)
+  - first:
+      1: 100210
+    second: Bone33(mirrored)(mirrored)
+  - first:
+      1: 100212
+    second: Bone38
+  - first:
+      1: 100214
+    second: Bone39
+  - first:
+      1: 100216
+    second: Bone41
+  - first:
+      1: 100218
+    second: Bone43
+  - first:
+      1: 100220
+    second: Bone44
+  - first:
+      1: 100222
+    second: Bone45
+  - first:
+      1: 100224
+    second: Bone47
+  - first:
+      1: 100226
+    second: Bone47(mirrored)
+  - first:
+      1: 100228
+    second: Bone48
+  - first:
+      1: 100230
+    second: Bone48(mirrored)
+  - first:
+      1: 100232
+    second: Bone49
+  - first:
+      1: 100234
+    second: Bone49(mirrored)
+  - first:
+      1: 100236
+    second: Bone50
+  - first:
+      1: 100238
+    second: Bone50(mirrored)
+  - first:
+      1: 100240
+    second: Bone51
+  - first:
+      1: 100242
+    second: Bone51(mirrored)
+  - first:
+      1: 100244
+    second: Bone74
+  - first:
+      1: 100246
+    second: Bone75
+  - first:
+      1: 100248
+    second: Bone77
+  - first:
+      1: 100250
+    second: Bone79
+  - first:
+      1: 100252
+    second: Bone79(mirrored)
+  - first:
+      1: 100254
+    second: Hero_Huangxiaoyan
+  - first:
+      1: 100256
+    second: //RootNode
+  - first:
+      1: 100258
+    second: Hero_huangxiaoyan_body
+  - first:
+      1: 100260
+    second: Hero_huangxiaoyan_body_0
+  - first:
+      1: 100262
+    second: Hero_Huangxiaoyan_Face
+  - first:
+      1: 100264
+    second: Hero_Huangxiaoyan_Face_0
+  - first:
+      1: 100266
+    second: Hero_Huangxiaoyan_hair
+  - first:
+      1: 100268
+    second: Hero_Huangxiaoyan_hair_0
+  - first:
+      1: 100270
+    second: node_back
+  - first:
+      1: 100272
+    second: node_chest
+  - first:
+      1: 100274
+    second: node_fix
+  - first:
+      1: 100276
+    second: node_foot_left
+  - first:
+      1: 100278
+    second: node_foot_point
+  - first:
+      1: 100280
+    second: node_foot_right
+  - first:
+      1: 100282
+    second: node_hand_left
+  - first:
+      1: 100284
+    second: node_hand_right
+  - first:
+      1: 100286
+    second: node_head
+  - first:
+      1: 100288
+    second: node_head_point
+  - first:
+      1: 100290
+    second: node_lock
+  - first:
+      1: 100292
+    second: node_special_1
+  - first:
+      1: 100294
+    second: node_step_left
+  - first:
+      1: 100296
+    second: node_step_right
+  - first:
+      1: 100298
+    second: node_weapon_left
+  - first:
+      1: 100300
+    second: node_weapon_right
+  - first:
+      4: 400000
+    second: Bip01
+  - first:
+      4: 400002
+    second: Bip01 Footsteps
+  - first:
+      4: 400004
+    second: Bip01 Head
+  - first:
+      4: 400006
+    second: Bip01 L Calf
+  - first:
+      4: 400008
+    second: Bip01 L Clavicle
+  - first:
+      4: 400010
+    second: Bip01 L Finger0
+  - first:
+      4: 400012
+    second: Bip01 L Finger01
+  - first:
+      4: 400014
+    second: Bip01 L Finger02
+  - first:
+      4: 400016
+    second: Bip01 L Finger1
+  - first:
+      4: 400018
+    second: Bip01 L Finger11
+  - first:
+      4: 400020
+    second: Bip01 L Finger12
+  - first:
+      4: 400022
+    second: Bip01 L Finger2
+  - first:
+      4: 400024
+    second: Bip01 L Finger21
+  - first:
+      4: 400026
+    second: Bip01 L Finger22
+  - first:
+      4: 400028
+    second: Bip01 L Finger3
+  - first:
+      4: 400030
+    second: Bip01 L Finger31
+  - first:
+      4: 400032
+    second: Bip01 L Finger32
+  - first:
+      4: 400034
+    second: Bip01 L Finger4
+  - first:
+      4: 400036
+    second: Bip01 L Finger41
+  - first:
+      4: 400038
+    second: Bip01 L Finger42
+  - first:
+      4: 400040
+    second: Bip01 L Foot
+  - first:
+      4: 400042
+    second: Bip01 L Forearm
+  - first:
+      4: 400044
+    second: Bip01 L Hand
+  - first:
+      4: 400046
+    second: Bip01 L Thigh
+  - first:
+      4: 400048
+    second: Bip01 L Toe0
+  - first:
+      4: 400050
+    second: Bip01 L UpperArm
+  - first:
+      4: 400052
+    second: Bip01 Neck
+  - first:
+      4: 400054
+    second: Bip01 Pelvis
+  - first:
+      4: 400056
+    second: Bip01 R Calf
+  - first:
+      4: 400058
+    second: Bip01 R Clavicle
+  - first:
+      4: 400060
+    second: Bip01 R Finger0
+  - first:
+      4: 400062
+    second: Bip01 R Finger01
+  - first:
+      4: 400064
+    second: Bip01 R Finger02
+  - first:
+      4: 400066
+    second: Bip01 R Finger1
+  - first:
+      4: 400068
+    second: Bip01 R Finger11
+  - first:
+      4: 400070
+    second: Bip01 R Finger12
+  - first:
+      4: 400072
+    second: Bip01 R Finger2
+  - first:
+      4: 400074
+    second: Bip01 R Finger21
+  - first:
+      4: 400076
+    second: Bip01 R Finger22
+  - first:
+      4: 400078
+    second: Bip01 R Finger3
+  - first:
+      4: 400080
+    second: Bip01 R Finger31
+  - first:
+      4: 400082
+    second: Bip01 R Finger32
+  - first:
+      4: 400084
+    second: Bip01 R Finger4
+  - first:
+      4: 400086
+    second: Bip01 R Finger41
+  - first:
+      4: 400088
+    second: Bip01 R Finger42
+  - first:
+      4: 400090
+    second: Bip01 R Foot
+  - first:
+      4: 400092
+    second: Bip01 R Forearm
+  - first:
+      4: 400094
+    second: Bip01 R Hand
+  - first:
+      4: 400096
+    second: Bip01 R Thigh
+  - first:
+      4: 400098
+    second: Bip01 R Toe0
+  - first:
+      4: 400100
+    second: Bip01 R UpperArm
+  - first:
+      4: 400102
+    second: Bip01 Spine
+  - first:
+      4: 400104
+    second: Bip01 Spine1
+  - first:
+      4: 400106
+    second: Bip01 Spine2
+  - first:
+      4: 400108
+    second: Bone01
+  - first:
+      4: 400110
+    second: Bone01(mirrored)
+  - first:
+      4: 400112
+    second: Bone02
+  - first:
+      4: 400114
+    second: Bone02(mirrored)
+  - first:
+      4: 400116
+    second: Bone03
+  - first:
+      4: 400118
+    second: Bone03(mirrored)
+  - first:
+      4: 400120
+    second: Bone04
+  - first:
+      4: 400122
+    second: Bone04(mirrored)
+  - first:
+      4: 400124
+    second: Bone06
+  - first:
+      4: 400126
+    second: Bone06(mirrored)
+  - first:
+      4: 400128
+    second: Bone07
+  - first:
+      4: 400130
+    second: Bone07(mirrored)
+  - first:
+      4: 400132
+    second: Bone08
+  - first:
+      4: 400134
+    second: Bone08(mirrored)
+  - first:
+      4: 400136
+    second: Bone088
+  - first:
+      4: 400138
+    second: Bone089
+  - first:
+      4: 400140
+    second: Bone09
+  - first:
+      4: 400142
+    second: Bone09(mirrored)
+  - first:
+      4: 400144
+    second: Bone090
+  - first:
+      4: 400146
+    second: Bone091
+  - first:
+      4: 400148
+    second: Bone092
+  - first:
+      4: 400150
+    second: Bone093
+  - first:
+      4: 400152
+    second: Bone094
+  - first:
+      4: 400154
+    second: Bone10
+  - first:
+      4: 400156
+    second: Bone10(mirrored)
+  - first:
+      4: 400158
+    second: Bone102
+  - first:
+      4: 400160
+    second: Bone102(mirrored)
+  - first:
+      4: 400162
+    second: Bone103
+  - first:
+      4: 400164
+    second: Bone103(mirrored)
+  - first:
+      4: 400166
+    second: Bone104
+  - first:
+      4: 400168
+    second: Bone104(mirrored)
+  - first:
+      4: 400170
+    second: Bone105
+  - first:
+      4: 400172
+    second: Bone105(mirrored)
+  - first:
+      4: 400174
+    second: Bone106
+  - first:
+      4: 400176
+    second: Bone106(mirrored)
+  - first:
+      4: 400178
+    second: Bone107
+  - first:
+      4: 400180
+    second: Bone107(mirrored)
+  - first:
+      4: 400182
+    second: Bone14
+  - first:
+      4: 400184
+    second: Bone15
+  - first:
+      4: 400186
+    second: Bone16
+  - first:
+      4: 400188
+    second: Bone17
+  - first:
+      4: 400190
+    second: Bone19
+  - first:
+      4: 400192
+    second: Bone22
+  - first:
+      4: 400194
+    second: Bone25
+  - first:
+      4: 400196
+    second: Bone26
+  - first:
+      4: 400198
+    second: Bone29
+  - first:
+      4: 400200
+    second: Bone31(mirrored)
+  - first:
+      4: 400202
+    second: Bone31(mirrored)(mirrored)
+  - first:
+      4: 400204
+    second: Bone32(mirrored)
+  - first:
+      4: 400206
+    second: Bone32(mirrored)(mirrored)
+  - first:
+      4: 400208
+    second: Bone33(mirrored)
+  - first:
+      4: 400210
+    second: Bone33(mirrored)(mirrored)
+  - first:
+      4: 400212
+    second: Bone38
+  - first:
+      4: 400214
+    second: Bone39
+  - first:
+      4: 400216
+    second: Bone41
+  - first:
+      4: 400218
+    second: Bone43
+  - first:
+      4: 400220
+    second: Bone44
+  - first:
+      4: 400222
+    second: Bone45
+  - first:
+      4: 400224
+    second: Bone47
+  - first:
+      4: 400226
+    second: Bone47(mirrored)
+  - first:
+      4: 400228
+    second: Bone48
+  - first:
+      4: 400230
+    second: Bone48(mirrored)
+  - first:
+      4: 400232
+    second: Bone49
+  - first:
+      4: 400234
+    second: Bone49(mirrored)
+  - first:
+      4: 400236
+    second: Bone50
+  - first:
+      4: 400238
+    second: Bone50(mirrored)
+  - first:
+      4: 400240
+    second: Bone51
+  - first:
+      4: 400242
+    second: Bone51(mirrored)
+  - first:
+      4: 400244
+    second: Bone74
+  - first:
+      4: 400246
+    second: Bone75
+  - first:
+      4: 400248
+    second: Bone77
+  - first:
+      4: 400250
+    second: Bone79
+  - first:
+      4: 400252
+    second: Bone79(mirrored)
+  - first:
+      4: 400254
+    second: //RootNode
+  - first:
+      4: 400256
+    second: Hero_Huangxiaoyan
+  - first:
+      4: 400258
+    second: Hero_huangxiaoyan_body
+  - first:
+      4: 400260
+    second: Hero_huangxiaoyan_body_0
+  - first:
+      4: 400262
+    second: Hero_Huangxiaoyan_Face
+  - first:
+      4: 400264
+    second: Hero_Huangxiaoyan_Face_0
+  - first:
+      4: 400266
+    second: Hero_Huangxiaoyan_hair
+  - first:
+      4: 400268
+    second: Hero_Huangxiaoyan_hair_0
+  - first:
+      4: 400270
+    second: node_back
+  - first:
+      4: 400272
+    second: node_chest
+  - first:
+      4: 400274
+    second: node_fix
+  - first:
+      4: 400276
+    second: node_foot_left
+  - first:
+      4: 400278
+    second: node_foot_point
+  - first:
+      4: 400280
+    second: node_foot_right
+  - first:
+      4: 400282
+    second: node_hand_left
+  - first:
+      4: 400284
+    second: node_hand_right
+  - first:
+      4: 400286
+    second: node_head
+  - first:
+      4: 400288
+    second: node_head_point
+  - first:
+      4: 400290
+    second: node_lock
+  - first:
+      4: 400292
+    second: node_special_1
+  - first:
+      4: 400294
+    second: node_step_left
+  - first:
+      4: 400296
+    second: node_step_right
+  - first:
+      4: 400298
+    second: node_weapon_left
+  - first:
+      4: 400300
+    second: node_weapon_right
+  - first:
+      43: 4300000
+    second: Hero_huangxiaoyan_body_0
+  - first:
+      43: 4300002
+    second: Hero_Huangxiaoyan_Face_0
+  - first:
+      43: 4300004
+    second: Hero_Huangxiaoyan_hair_0
+  - first:
+      74: 7400000
+    second: Huangxiaoyan_Idle_00_loop
+  - first:
+      74: 7400002
+    second: Huangxiaoyan_NormalAttack_01
+  - first:
+      74: 7400004
+    second: Huangxiaoyan_NormalAttack_02
+  - first:
+      74: 7400006
+    second: Huangxiaoyan_NormalAttack_03
+  - first:
+      74: 7400008
+    second: Huangxiaoyan_NormalAttack_04
+  - first:
+      74: 7400010
+    second: Huangxiaoyan_NormalAttack_05
+  - first:
+      74: 7400012
+    second: Huangxiaoyan_Run_loop
+  - first:
+      74: 7400014
+    second: Huangxiaoyan_SkillAttack_02_01
+  - first:
+      74: 7400016
+    second: Huangxiaoyan_DodgeFront
+  - first:
+      74: 7400018
+    second: Huangxiaoyan_SkillAttack_03_01
+  - first:
+      74: 7400020
+    second: Huangxiaoyan_RunStop
+  - first:
+      74: 7400022
+    second: Huangxiaoyan_UniqueSkillAttack_01
+  - first:
+      74: 7400024
+    second: Huangxiaoyan_Idle_01
+  - first:
+      74: 7400026
+    second: Huangxiaoyan_Idle_02
+  - first:
+      74: 7400028
+    second: Huangxiaoyan_SkillAttack_01_01
+  - first:
+      74: 7400030
+    second: Huangxiaoyan_Escape_loop
+  - first:
+      74: 7400032
+    second: Huangxiaoyan_Win
+  - first:
+      74: 7400034
+    second: Huangxiaoyan_SkillAttack_00_01
+  - first:
+      74: 7400036
+    second: Huangxiaoyan_AreaMove_1
+  - first:
+      74: 7400038
+    second: Huangxiaoyan_AreaMove_2
+  - first:
+      74: 7400040
+    second: Huangxiaoyan_HurtLand_Normal
+  - first:
+      74: 7400042
+    second: Huangxiaoyan_FlyUp
+  - first:
+      74: 7400044
+    second: Huangxiaoyan_HurtFly_Normal
+  - first:
+      74: 7400046
+    second: Huangxiaoyan_FlyAway
+  - first:
+      74: 7400048
+    second: Huangxiaoyan_Dead
+  - first:
+      74: 7400050
+    second: Huangxiaoyan_HurtLand_Left
+  - first:
+      74: 7400052
+    second: Huangxiaoyan_HurtLand_Right
+  - first:
+      74: 7400054
+    second: Huangxiaoyan_HurtFly_Left
+  - first:
+      74: 7400056
+    second: Huangxiaoyan_HurtFly_Right
+  - first:
+      74: 7400058
+    second: Huangxiaoyan_UniquePose
+  - first:
+      74: 7400060
+    second: Huangxiaoyan_Faint_loop
+  - first:
+      74: 7400062
+    second: Huangxiaoyan_SkillAttack_03_02
+  - first:
+      95: 9500000
+    second: //RootNode
+  - first:
+      137: 13700000
+    second: Hero_huangxiaoyan_body_0
+  - first:
+      137: 13700002
+    second: Hero_Huangxiaoyan_Face_0
+  - first:
+      137: 13700004
+    second: Hero_Huangxiaoyan_hair_0
+  externalObjects: {}
+  materials:
+    materialImportMode: 1
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 0
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    rigImportErrors: 
+    rigImportWarnings: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 3
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths:
+    - Hero_Huangxiaoyan
+    extraUserProperties: []
+    clipAnimations:
+    - serializedVersion: 16
+      name: Huangxiaoyan_Idle_00_loop
+      takeName: Huangxiaoyan_Idle_00_loop
+      internalID: 0
+      firstFrame: 0
+      lastFrame: 51
+      wrapMode: 2
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 1
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Huangxiaoyan_NormalAttack_01
+      takeName: Huangxiaoyan_NormalAttack_01
+      internalID: 0
+      firstFrame: 0
+      lastFrame: 51
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 1
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Huangxiaoyan_NormalAttack_02
+      takeName: Huangxiaoyan_NormalAttack_02
+      internalID: 0
+      firstFrame: 0
+      lastFrame: 51
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Huangxiaoyan_NormalAttack_03
+      takeName: Huangxiaoyan_NormalAttack_03
+      internalID: 0
+      firstFrame: 0
+      lastFrame: 53
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Huangxiaoyan_NormalAttack_04
+      takeName: Huangxiaoyan_NormalAttack_04
+      internalID: 0
+      firstFrame: 0
+      lastFrame: 65
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Huangxiaoyan_NormalAttack_05
+      takeName: Huangxiaoyan_NormalAttack_05
+      internalID: 0
+      firstFrame: 0
+      lastFrame: 78
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Huangxiaoyan_Run_loop
+      takeName: Huangxiaoyan_Run_loop
+      internalID: 0
+      firstFrame: 0
+      lastFrame: 20
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 1
+      loopBlend: 1
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Huangxiaoyan_SkillAttack_02_01
+      takeName: Huangxiaoyan_SkillAttack_02_01
+      internalID: 0
+      firstFrame: 0
+      lastFrame: 78
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Huangxiaoyan_DodgeFront
+      takeName: Huangxiaoyan_DodgeFront
+      internalID: 0
+      firstFrame: 0
+      lastFrame: 78
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Huangxiaoyan_SkillAttack_03_01
+      takeName: Huangxiaoyan_SkillAttack_03_01
+      internalID: 0
+      firstFrame: 0
+      lastFrame: 78
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Huangxiaoyan_RunStop
+      takeName: Huangxiaoyan_RunStop
+      internalID: 0
+      firstFrame: 0
+      lastFrame: 78
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Huangxiaoyan_UniqueSkillAttack_01
+      takeName: Huangxiaoyan_UniqueSkillAttack_01
+      internalID: 0
+      firstFrame: 0
+      lastFrame: 130
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Huangxiaoyan_Idle_01
+      takeName: Huangxiaoyan_Idle_01
+      internalID: 0
+      firstFrame: 0
+      lastFrame: 100
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 1
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Huangxiaoyan_Idle_02
+      takeName: Huangxiaoyan_Idle_02
+      internalID: 0
+      firstFrame: 0
+      lastFrame: 130
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Huangxiaoyan_SkillAttack_01_01
+      takeName: Huangxiaoyan_SkillAttack_01_01
+      internalID: 0
+      firstFrame: 0
+      lastFrame: 130
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Huangxiaoyan_Escape_loop
+      takeName: Huangxiaoyan_Escape_loop
+      internalID: 0
+      firstFrame: 0
+      lastFrame: 130
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Huangxiaoyan_Win
+      takeName: Huangxiaoyan_Win
+      internalID: 0
+      firstFrame: 0
+      lastFrame: 130
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Huangxiaoyan_SkillAttack_00_01
+      takeName: Huangxiaoyan_SkillAttack_00_01
+      internalID: 0
+      firstFrame: 0
+      lastFrame: 130
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Huangxiaoyan_AreaMove_1
+      takeName: Huangxiaoyan_AreaMove_1
+      internalID: 0
+      firstFrame: 0
+      lastFrame: 130
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Huangxiaoyan_AreaMove_2
+      takeName: Huangxiaoyan_AreaMove_2
+      internalID: 0
+      firstFrame: 0
+      lastFrame: 130
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Huangxiaoyan_HurtLand_Normal
+      takeName: Huangxiaoyan_HurtLand_Normal
+      internalID: 0
+      firstFrame: 0
+      lastFrame: 130
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Huangxiaoyan_FlyUp
+      takeName: Huangxiaoyan_FlyUp
+      internalID: 0
+      firstFrame: 0
+      lastFrame: 130
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Huangxiaoyan_HurtFly_Normal
+      takeName: Huangxiaoyan_HurtFly_Normal
+      internalID: 0
+      firstFrame: 0
+      lastFrame: 130
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Huangxiaoyan_FlyAway
+      takeName: Huangxiaoyan_FlyAway
+      internalID: 0
+      firstFrame: 0
+      lastFrame: 130
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Huangxiaoyan_Dead
+      takeName: Huangxiaoyan_Dead
+      internalID: 0
+      firstFrame: 0
+      lastFrame: 130
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Huangxiaoyan_HurtLand_Left
+      takeName: Huangxiaoyan_HurtLand_Left
+      internalID: 0
+      firstFrame: 0
+      lastFrame: 130
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Huangxiaoyan_HurtLand_Right
+      takeName: Huangxiaoyan_HurtLand_Right
+      internalID: 0
+      firstFrame: 0
+      lastFrame: 130
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Huangxiaoyan_HurtFly_Left
+      takeName: Huangxiaoyan_HurtFly_Left
+      internalID: 0
+      firstFrame: 0
+      lastFrame: 130
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Huangxiaoyan_HurtFly_Right
+      takeName: Huangxiaoyan_HurtFly_Right
+      internalID: 0
+      firstFrame: 0
+      lastFrame: 130
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Huangxiaoyan_UniquePose
+      takeName: Huangxiaoyan_UniquePose
+      internalID: 0
+      firstFrame: 0
+      lastFrame: 130
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Huangxiaoyan_Faint_loop
+      takeName: Huangxiaoyan_Faint_loop
+      internalID: 0
+      firstFrame: 0
+      lastFrame: 130
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    - serializedVersion: 16
+      name: Huangxiaoyan_SkillAttack_03_02
+      takeName: Huangxiaoyan_SkillAttack_03_02
+      internalID: 0
+      firstFrame: 0
+      lastFrame: 130
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    isReadable: 1
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 100
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 0
+    importBlendShapes: 1
+    importCameras: 0
+    importLights: 0
+    nodeNameCollisionStrategy: 0
+    fileIdsGeneration: 1
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    meshOptimizationFlags: -1
+    indexFormat: 1
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 0
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 0
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 1
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human:
+    - boneName: Bip01 Pelvis
+      humanName: Hips
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 L Thigh
+      humanName: LeftUpperLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 R Thigh
+      humanName: RightUpperLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 L Calf
+      humanName: LeftLowerLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 R Calf
+      humanName: RightLowerLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 L Foot
+      humanName: LeftFoot
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 R Foot
+      humanName: RightFoot
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 Spine
+      humanName: Spine
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 Spine1
+      humanName: Chest
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 Neck
+      humanName: Neck
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 Head
+      humanName: Head
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 L Clavicle
+      humanName: LeftShoulder
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 R Clavicle
+      humanName: RightShoulder
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 L UpperArm
+      humanName: LeftUpperArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 R UpperArm
+      humanName: RightUpperArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 L Forearm
+      humanName: LeftLowerArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 R Forearm
+      humanName: RightLowerArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 L Hand
+      humanName: LeftHand
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 R Hand
+      humanName: RightHand
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 L Toe0
+      humanName: LeftToes
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 R Toe0
+      humanName: RightToes
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 L Finger0
+      humanName: Left Thumb Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 L Finger01
+      humanName: Left Thumb Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 L Finger02
+      humanName: Left Thumb Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 L Finger1
+      humanName: Left Index Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 L Finger11
+      humanName: Left Index Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 L Finger12
+      humanName: Left Index Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 L Finger2
+      humanName: Left Middle Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 L Finger21
+      humanName: Left Middle Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 L Finger22
+      humanName: Left Middle Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 L Finger3
+      humanName: Left Ring Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 L Finger31
+      humanName: Left Ring Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 L Finger32
+      humanName: Left Ring Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 L Finger4
+      humanName: Left Little Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 L Finger41
+      humanName: Left Little Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 L Finger42
+      humanName: Left Little Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 R Finger0
+      humanName: Right Thumb Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 R Finger01
+      humanName: Right Thumb Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 R Finger02
+      humanName: Right Thumb Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 R Finger1
+      humanName: Right Index Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 R Finger11
+      humanName: Right Index Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 R Finger12
+      humanName: Right Index Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 R Finger2
+      humanName: Right Middle Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 R Finger21
+      humanName: Right Middle Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 R Finger22
+      humanName: Right Middle Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 R Finger3
+      humanName: Right Ring Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 R Finger31
+      humanName: Right Ring Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 R Finger32
+      humanName: Right Ring Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 R Finger4
+      humanName: Right Little Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 R Finger41
+      humanName: Right Little Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 R Finger42
+      humanName: Right Little Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Bip01 Spine2
+      humanName: UpperChest
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    skeleton:
+    - name: Hero_Huangxiaoyan(Clone)
+      parentName: 
+      position: {x: 0, y: 0, z: 0}
+      rotation: {x: -0.030479927, y: 0.21378104, z: 0.07000387, w: 0.9738933}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Hero_Huangxiaoyan
+      parentName: Hero_Huangxiaoyan(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: node_foot_point
+      parentName: Hero_Huangxiaoyan
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: node_fix
+      parentName: Hero_Huangxiaoyan
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: node_head_point
+      parentName: Hero_Huangxiaoyan
+      position: {x: -0, y: 0.017, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Bip01
+      parentName: Hero_Huangxiaoyan
+      position: {x: -0.00044900004, y: 0.00984, z: 0.000324}
+      rotation: {x: -0.53248984, y: 0.41259214, z: 0.36049312, w: 0.6451877}
+      scale: {x: 0.99999994, y: 0.99999994, z: 1}
+    - name: Bip01 Footsteps
+      parentName: Bip01
+      position: {x: -0.00025399998, y: -0.001697, z: -0.00966}
+      rotation: {x: -0.07970094, y: -0.036800437, z: -0.5467064, w: 0.8327098}
+      scale: {x: 1, y: 1, z: 1}
+    - name: node_special_1
+      parentName: Bip01
+      position: {x: -0.000063, y: 0, z: 0.002544}
+      rotation: {x: -0.08239818, y: 0.030399328, z: 0.20229553, w: 0.9753784}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Bip01 Pelvis
+      parentName: Bip01
+      position: {x: -0.00004183756, y: -0.0016947106, z: 0.0005665853}
+      rotation: {x: 0.5, y: -0.5, z: -0.5, w: -0.5}
+      scale: {x: 1, y: 0.9999999, z: 1.0000001}
+    - name: Bip01 Spine
+      parentName: Bip01 Pelvis
+      position: {x: -0.001131, y: 0.000093999995, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1.0000001, y: 1.0000002, z: 1.0000001}
+    - name: Bip01 Spine1
+      parentName: Bip01 Spine
+      position: {x: -0.00063900003, y: -0.000001, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1.0000002, y: 1.0000004, z: 1.0000001}
+    - name: node_back
+      parentName: Bip01 Spine1
+      position: {x: -0.0007760286, y: -0.0000011301041, z: 0.000000003576279}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 0.8378716, y: 0.83787215, z: 0.837872}
+    - name: Bip01 Spine2
+      parentName: Bip01 Spine1
+      position: {x: -0.000776, y: -0.000001, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1, y: 0.9999997, z: 1}
+    - name: node_lock
+      parentName: Bip01 Spine2
+      position: {x: -0.00087732327, y: -0.0007171872, z: -0.0000000035762788}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 0.99999994, y: 1.0000008, z: 0.9999994}
+    - name: node_chest
+      parentName: Bip01 Spine2
+      position: {x: 0.00057218195, y: -0.0006584025, z: 0.0000000011920935}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 0.9999997, y: 0.9999996, z: 1.0000002}
+    - name: Bone79(mirrored)
+      parentName: Bip01 Spine2
+      position: {x: -0.00023699999, y: 0.000576, z: -0.00057999993}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1.0000001, y: 0.99999994, z: 1}
+    - name: Bone79
+      parentName: Bip01 Spine2
+      position: {x: -0.00023699999, y: 0.000576, z: 0.000576}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1, y: 0.9999997, z: 0.9999997}
+    - name: Bip01 Neck
+      parentName: Bip01 Spine2
+      position: {x: -0.0017329999, y: -0.00029300002, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1.0000002, y: 1.0000005, z: 1.0000001}
+    - name: Bip01 L Clavicle
+      parentName: Bip01 Neck
+      position: {x: 0.00048500003, y: 0.000221, z: 0.000139}
+      rotation: {x: 0.7071068, y: -0.000000030908623, z: -0.7071068, w: 0.000000030908623}
+      scale: {x: 1.0000001, y: 1.0000007, z: 1.0000002}
+    - name: Bip01 L UpperArm
+      parentName: Bip01 L Clavicle
+      position: {x: -0.0010449999, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 0.99999994, y: 1, z: 1}
+    - name: Bip01 L Forearm
+      parentName: Bip01 L UpperArm
+      position: {x: -0.001911, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1.0000004, y: 1.0000004, z: 1.0000002}
+    - name: Bone01(mirrored)
+      parentName: Bip01 L Forearm
+      position: {x: -0.00052599993, y: 0.000131, z: 0.000016}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1, y: 1.0000002, z: 1.0000001}
+    - name: Bone02(mirrored)
+      parentName: Bone01(mirrored)
+      position: {x: -0.0010159999, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1.0000002, y: 1.0000004, z: 1.0000002}
+    - name: Bone03(mirrored)
+      parentName: Bone02(mirrored)
+      position: {x: -0.000694, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: Bone04(mirrored)
+      parentName: Bone03(mirrored)
+      position: {x: -0.00065, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1.0000006, y: 1.0000004, z: 1.0000004}
+    - name: Bone06(mirrored)
+      parentName: Bone04(mirrored)
+      position: {x: -0.000659, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 0.99999994, y: 0.99999994, z: 1.0000004}
+    - name: Bone07(mirrored)
+      parentName: Bone06(mirrored)
+      position: {x: -0.00064499996, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 0.99999994, y: 0.99999994, z: 1}
+    - name: Bone08(mirrored)
+      parentName: Bone07(mirrored)
+      position: {x: -0.00059999997, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1.0000001, y: 1, z: 1.0000006}
+    - name: Bone09(mirrored)
+      parentName: Bone08(mirrored)
+      position: {x: -0.000583, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 0.9999997, y: 0.9999997, z: 0.9999996}
+    - name: Bone10(mirrored)
+      parentName: Bone09(mirrored)
+      position: {x: -0.0005409999, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1.0000004, y: 0.9999998, z: 1.0000002}
+    - name: Bip01 L Hand
+      parentName: Bip01 L Forearm
+      position: {x: -0.002449, y: 0, z: 0}
+      rotation: {x: 0.7071068, y: 0, z: 0, w: -0.7071068}
+      scale: {x: 0.99999994, y: 1, z: 0.99999994}
+    - name: node_weapon_left
+      parentName: Bip01 L Hand
+      position: {x: -0.0003459266, y: 0.00027392388, z: 0.00030550483}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1.0000002, y: 1.0000006, z: 1.0000004}
+    - name: node_hand_left
+      parentName: Bip01 L Hand
+      position: {x: -0.0010551222, y: 0.000281201, z: 0.0003083432}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1.0000005, y: 1.0000006, z: 1.0000012}
+    - name: Bip01 L Finger2
+      parentName: Bip01 L Hand
+      position: {x: -0.000912, y: 0, z: -0.000081}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1.0000001, y: 1.0000002, z: 1.0000005}
+    - name: Bip01 L Finger21
+      parentName: Bip01 L Finger2
+      position: {x: -0.00039499998, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 0.99999994, y: 1.0000001, z: 0.9999998}
+    - name: Bip01 L Finger22
+      parentName: Bip01 L Finger21
+      position: {x: -0.00022999999, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1.0000002, y: 1.0000001, z: 1.0000001}
+    - name: Bip01 L Finger1
+      parentName: Bip01 L Hand
+      position: {x: -0.00092099997, y: 0, z: -0.00023699999}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1.0000002, y: 1.0000006, z: 1.0000005}
+    - name: Bip01 L Finger11
+      parentName: Bip01 L Finger1
+      position: {x: -0.000265, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1.0000005, y: 1.0000006, z: 1.000001}
+    - name: Bip01 L Finger12
+      parentName: Bip01 L Finger11
+      position: {x: -0.000253, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1.0000001, y: 0.9999997, z: 0.9999997}
+    - name: Bip01 L Finger3
+      parentName: Bip01 L Hand
+      position: {x: -0.000912, y: 0.000016, z: 0.00009799999}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1.0000004, y: 1.0000004, z: 1.0000002}
+    - name: Bip01 L Finger31
+      parentName: Bip01 L Finger3
+      position: {x: -0.00033799998, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1.0000002, y: 1.0000005, z: 1.0000007}
+    - name: Bip01 L Finger32
+      parentName: Bip01 L Finger31
+      position: {x: -0.00021600001, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1.0000008, y: 1, z: 1.0000006}
+    - name: Bip01 L Finger4
+      parentName: Bip01 L Hand
+      position: {x: -0.000875, y: 0.000114999995, z: 0.00022999999}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1.0000004, y: 1.0000007, z: 1.0000005}
+    - name: Bip01 L Finger41
+      parentName: Bip01 L Finger4
+      position: {x: -0.00021400001, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 0.9999997, y: 0.9999996, z: 0.9999998}
+    - name: Bip01 L Finger42
+      parentName: Bip01 L Finger41
+      position: {x: -0.00014, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1.0000002, y: 1, z: 1}
+    - name: Bip01 L Finger0
+      parentName: Bip01 L Hand
+      position: {x: -0.000363, y: 0.000048999995, z: -0.000249}
+      rotation: {x: 0, y: 0.3826835, z: 0, w: -0.9238795}
+      scale: {x: 1, y: 1, z: 1.0000002}
+    - name: Bip01 L Finger01
+      parentName: Bip01 L Finger0
+      position: {x: -0.00033399998, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1.0000001, y: 0.9999997, z: 1.0000001}
+    - name: Bip01 L Finger02
+      parentName: Bip01 L Finger01
+      position: {x: -0.00025, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1.0000002, y: 1.0000001, z: 1.0000002}
+    - name: Bip01 R Clavicle
+      parentName: Bip01 Neck
+      position: {x: 0.000448, y: 0.000321, z: -0.000012}
+      rotation: {x: 0.7071068, y: -0.000000030908623, z: 0.7071068, w: -0.000000030908623}
+      scale: {x: 1.0000006, y: 1.0000008, z: 1.0000002}
+    - name: Bip01 R UpperArm
+      parentName: Bip01 R Clavicle
+      position: {x: -0.0010449999, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1.0000004, y: 1.0000002, z: 1.0000001}
+    - name: Bip01 R Forearm
+      parentName: Bip01 R UpperArm
+      position: {x: -0.001911, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1.0000001, y: 0.99999994, z: 1.0000001}
+    - name: Bone01
+      parentName: Bip01 R Forearm
+      position: {x: -0.00052599993, y: 0.000131, z: -0.000016}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 0.99999994, y: 1, z: 1.0000002}
+    - name: Bone02
+      parentName: Bone01
+      position: {x: -0.0010159999, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1.0000004, y: 1.0000002, z: 1.0000005}
+    - name: Bone03
+      parentName: Bone02
+      position: {x: -0.000694, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1.0000001, y: 1.0000004, z: 1}
+    - name: Bone04
+      parentName: Bone03
+      position: {x: -0.00065, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 0.99999994, y: 1, z: 1.0000004}
+    - name: Bone06
+      parentName: Bone04
+      position: {x: -0.000659, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1.0000004, y: 1.0000004, z: 0.9999998}
+    - name: Bone07
+      parentName: Bone06
+      position: {x: -0.00064499996, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 0.99999994, y: 0.9999998, z: 1.0000001}
+    - name: Bone08
+      parentName: Bone07
+      position: {x: -0.00059999997, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1.0000001, y: 1.0000002, z: 1}
+    - name: Bone09
+      parentName: Bone08
+      position: {x: -0.000583, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1.0000002, y: 1.0000005, z: 1.0000001}
+    - name: Bone10
+      parentName: Bone09
+      position: {x: -0.0005409999, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1.0000002, y: 0.9999997, z: 1.0000004}
+    - name: Bip01 R Hand
+      parentName: Bip01 R Forearm
+      position: {x: -0.002449, y: 0, z: 0}
+      rotation: {x: 0.7071068, y: 0, z: 0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 0.9999997}
+    - name: node_hand_right
+      parentName: Bip01 R Hand
+      position: {x: -0.0011573359, y: 0.00028247357, z: -0.00030578623}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 0.99999994, y: 1.0000013, z: 1.0000004}
+    - name: node_weapon_right
+      parentName: Bip01 R Hand
+      position: {x: -0.00087800005, y: 0.00021, z: 0.000134}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1.0000004, y: 1, z: 0.99999917}
+    - name: Bip01 R Finger0
+      parentName: Bip01 R Hand
+      position: {x: -0.000363, y: 0.000048999995, z: 0.000249}
+      rotation: {x: 0, y: 0.38268346, z: 0, w: 0.9238795}
+      scale: {x: 1.0000001, y: 1.0000002, z: 1.0000001}
+    - name: Bip01 R Finger01
+      parentName: Bip01 R Finger0
+      position: {x: -0.00033399998, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1.0000001, y: 0.99999994, z: 0.99999994}
+    - name: Bip01 R Finger02
+      parentName: Bip01 R Finger01
+      position: {x: -0.00025, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1.0000002, y: 1, z: 1.0000001}
+    - name: Bip01 R Finger1
+      parentName: Bip01 R Hand
+      position: {x: -0.00092099997, y: 0, z: 0.00023699999}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1.0000002, y: 1, z: 1.0000005}
+    - name: Bip01 R Finger11
+      parentName: Bip01 R Finger1
+      position: {x: -0.000265, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1.0000001, y: 1.0000001, z: 0.99999994}
+    - name: Bip01 R Finger12
+      parentName: Bip01 R Finger11
+      position: {x: -0.000253, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 0.99999994, y: 1.0000002, z: 0.99999994}
+    - name: Bip01 R Finger2
+      parentName: Bip01 R Hand
+      position: {x: -0.000912, y: 0, z: 0.000081}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1.0000002, y: 0.99999994, z: 1.0000001}
+    - name: Bip01 R Finger21
+      parentName: Bip01 R Finger2
+      position: {x: -0.00039499998, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 0.9999998, y: 1.0000001, z: 0.99999994}
+    - name: Bip01 R Finger22
+      parentName: Bip01 R Finger21
+      position: {x: -0.00022999999, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1.0000002, y: 0.9999996, z: 0.99999994}
+    - name: Bip01 R Finger3
+      parentName: Bip01 R Hand
+      position: {x: -0.000912, y: 0.000016, z: -0.00009799999}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 0.99999994, y: 1.0000001, z: 1.0000002}
+    - name: Bip01 R Finger31
+      parentName: Bip01 R Finger3
+      position: {x: -0.00033799998, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1.0000005, y: 1.0000001, z: 0.99999994}
+    - name: Bip01 R Finger32
+      parentName: Bip01 R Finger31
+      position: {x: -0.00021600001, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1, y: 1.0000001, z: 1.0000001}
+    - name: Bip01 R Finger4
+      parentName: Bip01 R Hand
+      position: {x: -0.000875, y: 0.000114999995, z: -0.00022999999}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1.0000002, y: 1, z: 1.0000002}
+    - name: Bip01 R Finger41
+      parentName: Bip01 R Finger4
+      position: {x: -0.00021400001, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1.0000001, y: 1.0000002, z: 0.99999994}
+    - name: Bip01 R Finger42
+      parentName: Bip01 R Finger41
+      position: {x: -0.00014, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 0.99999994, y: 1, z: 1.0000001}
+    - name: Bip01 Head
+      parentName: Bip01 Neck
+      position: {x: -0.000502, y: 0.000042, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1.0000008, y: 1.0000011, z: 1.0000008}
+    - name: Bone74
+      parentName: Bip01 Head
+      position: {x: -0.0020740002, y: 0.00048800002, z: 0.000004}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1, y: 1.0000001, z: 1.0000001}
+    - name: Bone75
+      parentName: Bone74
+      position: {x: -0.000517, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1.0000002, y: 1.0000002, z: 1}
+    - name: Bone77
+      parentName: Bone75
+      position: {x: -0.00035300004, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 0.9999996, y: 0.9999996, z: 1}
+    - name: Bone102
+      parentName: Bip01 Head
+      position: {x: 0.00019, y: -0.000808, z: -0.001013}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1.0000005, y: 1.0000005, z: 1.0000005}
+    - name: Bone103
+      parentName: Bone102
+      position: {x: -0.00122, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Bone104
+      parentName: Bone103
+      position: {x: -0.001214, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1.0000002, y: 1.0000002, z: 1}
+    - name: Bone105
+      parentName: Bone104
+      position: {x: -0.000919, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 0.9999997, y: 0.9999997, z: 1}
+    - name: Bone106
+      parentName: Bone105
+      position: {x: -0.001072, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 0.9999999, y: 0.9999999, z: 1}
+    - name: Bone107
+      parentName: Bone106
+      position: {x: -0.00094899995, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1.0000001, y: 1.0000001, z: 1}
+    - name: Bone102(mirrored)
+      parentName: Bip01 Head
+      position: {x: 0.00019, y: -0.000808, z: 0.0010100001}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1.0000002, y: 1.0000004, z: 1.0000005}
+    - name: Bone103(mirrored)
+      parentName: Bone102(mirrored)
+      position: {x: -0.00122, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 0.99999976, y: 0.99999976, z: 0.9999995}
+    - name: Bone104(mirrored)
+      parentName: Bone103(mirrored)
+      position: {x: -0.001214, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 0.9999999, y: 0.99999994, z: 1}
+    - name: Bone105(mirrored)
+      parentName: Bone104(mirrored)
+      position: {x: -0.000919, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1.0000002, y: 1, z: 0.9999999}
+    - name: Bone106(mirrored)
+      parentName: Bone105(mirrored)
+      position: {x: -0.001072, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1, y: 1.0000001, z: 0.9999999}
+    - name: Bone107(mirrored)
+      parentName: Bone106(mirrored)
+      position: {x: -0.00094899995, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 0.9999997, y: 1.0000001, z: 1.0000002}
+    - name: node_head
+      parentName: Bip01 Head
+      position: {x: -0.0008487832, y: -0.0003770924, z: -0.000000002384186}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1.087075, y: 1.0870756, z: 1.0870755}
+    - name: Bone14
+      parentName: Bip01 Head
+      position: {x: -0.000688, y: -0.00021999999, z: 0.001115}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 0.9999996, y: 1, z: 0.9999998}
+    - name: Bone15
+      parentName: Bone14
+      position: {x: -0.00073900004, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1.0000001, y: 0.99999994, z: 1}
+    - name: Bone17
+      parentName: Bone15
+      position: {x: -0.00036099998, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1, y: 1, z: 0.99999994}
+    - name: Bone47
+      parentName: Bip01 Head
+      position: {x: -0.000778, y: 0.00010899999, z: -0.000806}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1.0000004, y: 1.0000004, z: 1.0000002}
+    - name: Bone48
+      parentName: Bone47
+      position: {x: -0.00070000003, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1.0000002, y: 1.0000001, z: 1.0000002}
+    - name: Bone49
+      parentName: Bone48
+      position: {x: -0.000641, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1.0000002, y: 1.0000005, z: 1.0000001}
+    - name: Bone50
+      parentName: Bone49
+      position: {x: -0.000523, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Bone51
+      parentName: Bone50
+      position: {x: -0.000484, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Bone47(mirrored)
+      parentName: Bip01 Head
+      position: {x: -0.000778, y: 0.00010899999, z: 0.00081}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1.0000001, y: 1.0000002, z: 1.0000004}
+    - name: Bone48(mirrored)
+      parentName: Bone47(mirrored)
+      position: {x: -0.00070000003, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: Bone49(mirrored)
+      parentName: Bone48(mirrored)
+      position: {x: -0.000641, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1.0000005, y: 0.9999998, z: 1.0000005}
+    - name: Bone50(mirrored)
+      parentName: Bone49(mirrored)
+      position: {x: -0.000523, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 0.99999994, y: 1.0000001, z: 0.99999934}
+    - name: Bone51(mirrored)
+      parentName: Bone50(mirrored)
+      position: {x: -0.000484, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 0.99999994, y: 0.9999999, z: 1.0000002}
+    - name: Bone088
+      parentName: Bip01 Head
+      position: {x: -0.00012699999, y: -0.00087999995, z: -0.000003}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1, y: 1.0000005, z: 1.0000007}
+    - name: Bone089
+      parentName: Bone088
+      position: {x: -0.000837, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1.0000004, y: 1.0000006, z: 1.0000008}
+    - name: Bone090
+      parentName: Bone089
+      position: {x: -0.00084500003, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 0.99999994, y: 1.0000008, z: 1.0000006}
+    - name: Bone091
+      parentName: Bone090
+      position: {x: -0.00084500003, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1.0000005, y: 1.0000004, z: 1.0000005}
+    - name: Bone092
+      parentName: Bone091
+      position: {x: -0.00085600006, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: Bone093
+      parentName: Bone092
+      position: {x: -0.000911, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1.0000006, y: 1.0000006, z: 1.0000013}
+    - name: Bone094
+      parentName: Bone093
+      position: {x: -0.00102, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 0.99999887, y: 0.99999875, z: 0.9999979}
+    - name: Bip01 R Thigh
+      parentName: Bip01 Spine
+      position: {x: 0.001108, y: -0.000051000006, z: -0.000968}
+      rotation: {x: 0, y: 1, z: 0, w: -0.00000004371139}
+      scale: {x: 1.0000001, y: 1, z: 1}
+    - name: Bip01 R Calf
+      parentName: Bip01 R Thigh
+      position: {x: -0.004308, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1.0000001, y: 1.0000001, z: 1.0000004}
+    - name: Bip01 R Foot
+      parentName: Bip01 R Calf
+      position: {x: -0.0042379997, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1.0000001, y: 1.0000001, z: 1}
+    - name: node_foot_right
+      parentName: Bip01 R Foot
+      position: {x: -0.0004291566, y: -0.00056201464, z: 0.0000029169769}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1.0000001, y: 0.9999995, z: 1.0000007}
+    - name: node_step_right
+      parentName: Bip01 R Foot
+      position: {x: -0.0015047577, y: -0.000952921, z: 0.0000029203293}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 0.83787173, y: 0.8378714, z: 0.83787274}
+    - name: Bip01 R Toe0
+      parentName: Bip01 R Foot
+      position: {x: -0.001388, y: 0.0010049999, z: 0}
+      rotation: {x: 0, y: 0, z: 0.7071068, w: -0.7071068}
+      scale: {x: 1, y: 1.0000001, z: 1.0000001}
+    - name: Bip01 L Thigh
+      parentName: Bip01 Spine
+      position: {x: 0.0011580001, y: -0.000051000006, z: 0.000907}
+      rotation: {x: 0, y: 1, z: 0, w: -0.00000004371139}
+      scale: {x: 1.0000001, y: 1, z: 0.99999994}
+    - name: Bip01 L Calf
+      parentName: Bip01 L Thigh
+      position: {x: -0.004308, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 0.9999998, y: 1.0000001, z: 1.0000002}
+    - name: Bip01 L Foot
+      parentName: Bip01 L Calf
+      position: {x: -0.0042379997, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1.0000002, y: 1.0000002, z: 1.0000001}
+    - name: node_step_left
+      parentName: Bip01 L Foot
+      position: {x: -0.0014997238, y: -0.0009671782, z: -0.0000029233097}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 0.8378722, y: 0.837872, z: 0.837873}
+    - name: node_foot_left
+      parentName: Bip01 L Foot
+      position: {x: -0.00042915097, y: -0.00056200987, z: -0.000002924204}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 0.99999934, y: 1.0000013, z: 0.9999999}
+    - name: Bip01 L Toe0
+      parentName: Bip01 L Foot
+      position: {x: -0.001388, y: 0.0010049999, z: 0}
+      rotation: {x: 0, y: 0, z: 0.7071068, w: -0.7071068}
+      scale: {x: 0.99999994, y: 0.9999996, z: 1}
+    - name: Bone38
+      parentName: Bip01 Pelvis
+      position: {x: -0.000928, y: -0.000721, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 0.99999964, y: 1, z: 0.9999999}
+    - name: Bone39
+      parentName: Bone38
+      position: {x: -0.000832, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1.0000002, y: 1.0000004, z: 1}
+    - name: Bone41
+      parentName: Bone39
+      position: {x: -0.00065600005, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 0.9999996, y: 0.9999997, z: 1.0000001}
+    - name: Bone31(mirrored)(mirrored)
+      parentName: Bip01 Pelvis
+      position: {x: -0.0010540001, y: -0.000089, z: 0.00102}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 0.9999999, y: 1.0000004, z: 1.0000002}
+    - name: Bone32(mirrored)(mirrored)
+      parentName: Bone31(mirrored)(mirrored)
+      position: {x: -0.000694, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1.0000001, y: 1.0000005, z: 1.0000001}
+    - name: Bone33(mirrored)(mirrored)
+      parentName: Bone32(mirrored)(mirrored)
+      position: {x: -0.00047100004, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1.0000004, y: 1.0000005, z: 1.0000005}
+    - name: Bone31(mirrored)
+      parentName: Bip01 Pelvis
+      position: {x: -0.0010540001, y: -0.000089, z: -0.00102}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1.0000002, y: 1.0000004, z: 1.0000001}
+    - name: Bone32(mirrored)
+      parentName: Bone31(mirrored)
+      position: {x: -0.000694, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1.0000002, y: 1, z: 0.9999999}
+    - name: Bone33(mirrored)
+      parentName: Bone32(mirrored)
+      position: {x: -0.00047100004, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1.0000001, y: 1.0000001, z: 0.99999994}
+    - name: Bone16
+      parentName: Bip01 Pelvis
+      position: {x: -0.001105, y: 0.0008600001, z: -0.0006350001}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1, y: 1.0000002, z: 1.0000004}
+    - name: Bone19
+      parentName: Bone16
+      position: {x: -0.00064900005, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1.0000005, y: 1.0000005, z: 1.0000004}
+    - name: Bone22
+      parentName: Bone19
+      position: {x: -0.00037700002, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 0.9999998, y: 0.99999994, z: 1}
+    - name: Bone43
+      parentName: Bip01 Pelvis
+      position: {x: -0.000773, y: 0.000726, z: -0.00071099994}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1.0000006, y: 1.0000004, z: 1.0000004}
+    - name: Bone44
+      parentName: Bone43
+      position: {x: -0.000553, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1.0000004, y: 1.0000007, z: 1.0000002}
+    - name: Bone45
+      parentName: Bone44
+      position: {x: -0.000491, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1.0000001, y: 0.99999994, z: 1.0000002}
+    - name: Bone25
+      parentName: Bip01 Pelvis
+      position: {x: -0.000661, y: 0.00085300003, z: 0.000014}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 0.99999976, y: 0.9999999, z: 1.0000002}
+    - name: Bone26
+      parentName: Bone25
+      position: {x: -0.00082300004, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1.0000002, y: 1.0000002, z: 1}
+    - name: Bone29
+      parentName: Bone26
+      position: {x: -0.00070400006, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1.0000001, y: 1.0000001, z: 1}
+    - name: Hero_huangxiaoyan_body
+      parentName: Hero_Huangxiaoyan
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Hero_huangxiaoyan_body_0
+      parentName: Hero_huangxiaoyan_body
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Hero_Huangxiaoyan_Face
+      parentName: Hero_Huangxiaoyan
+      position: {x: -1.2562327e-12, y: 1.2562327e-12, z: -0.000028739254}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Hero_Huangxiaoyan_Face_0
+      parentName: Hero_Huangxiaoyan_Face
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Hero_Huangxiaoyan_hair
+      parentName: Hero_Huangxiaoyan
+      position: {x: -0, y: 0, z: -0.00011119701}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071068}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Hero_Huangxiaoyan_hair_0
+      parentName: Hero_Huangxiaoyan_hair
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 1
+    hasExtraRoot: 1
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 3
+  humanoidOversampling: 1
+  avatarSetup: 1
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 0
+  importBlendShapeDeformPercent: 0
+  remapMaterialsIfMaterialImportModeIsNone: 1
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
